@@ -3,6 +3,7 @@
 > **Disciplina:** Inteligência Artificial  
 > **Tema:** Treinamento e Validação de Rede Neural MLP (*Multi-Layer Perceptron*) com Scikit-Learn  
 > **Integrantes da Dupla:** Rhyan Nascimento e Vitória Leal  
+> **Vídeo da Apresentação (Máx. 5 minutos):** [apresentacao.mp4](./apresentacao.mp4)  
 > **Repositório GitHub:** [https://github.com/drgeralt/IA](https://github.com/drgeralt/IA)
 
 ---
